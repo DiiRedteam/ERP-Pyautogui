@@ -5,12 +5,14 @@ Projeto desenvolvido para automatizar processos repetitivos da equipe de logíst
 
 Funcionalidades:
 
--  Leitura automática de IDs de docas de um arquivo ".txt"
+-  Leitura automática de ID das docas de um arquivo ".txt"
 -  Navegação automatizada pela interface do ERP
 -  Click e digitação automática nos campos necessários
--  Processamento sequencial de múltiplas docas
+-  Processamento sequencial de várias docas
 -  Confirmação e progressão automática entre as etapas
--  Primeiro pegaremos os ID's das docas que estao em abreto no ERP da SANKHYA, depois adiocionando os ID's dentro do "aquivo.txt" exemplo: 43,44,60,55,59
+
+  
+Primeiro teremos que selecionar os "códigos" das docas que estao em abreto no ERP da SANKHYA, depois iremos adicionar os ID dentro do "aquivo.txt".   exemplo: 43,44,60,55,59
 
 o código replica o mouse e a digitação de todos os ID que estarao dentro do "arquivo.txt"
 
@@ -27,7 +29,7 @@ onde o script vai clicar para liberar a doca e seguir para a próxima etapa:
 <img width="626" height="249" alt="image" src="https://github.com/user-attachments/assets/aad96972-27db-4040-a153-8b7c4a0ee856" />
 
 
-script clica no OK e refazer o processo pulando para o proximo item do "documentos.txt"
+o script vai clicar no OK e vai refazer o processo, pulando para o ID item do "documentos.txt"
 
 <img width="956" height="516" alt="image" src="https://github.com/user-attachments/assets/1d81878b-7588-46ad-bc0f-ea4cb41cc0ed" />
 
